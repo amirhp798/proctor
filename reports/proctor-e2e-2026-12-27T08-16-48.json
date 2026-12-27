@@ -1,0 +1,2781 @@
+{
+  "startedAt": "2026-12-27T08:16:48.137Z",
+  "mode": "Studionet",
+  "scenario": "final",
+  "config": {
+    "chain": 61999,
+    "rpc": "https://studio.genlayer.com/api",
+    "windows": "{\"commit\":900,\"reveal\":720,\"set\":480,\"grade\":1200}",
+    "prize": "0.05 GEN",
+    "stake": "0.01 GEN",
+    "feePath": "Studio v0.123+ (fees sent with every write)",
+    "sponsor_start": "3 GEN",
+    "alice_start": "2 GEN",
+    "bob_start": "2 GEN",
+    "carol_start": "2 GEN",
+    "stranger_start": "2 GEN",
+    "contract": "0x77E79150C1A38779E3F82C513890F13e1505c0be"
+  },
+  "steps": [
+    {
+      "scenario": "basics",
+      "label": "a prize below the minimum",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0xc01d74ff0ea7aa7ae3204b88e631dea6b96633d86cbcc014fd5bd2445f556355",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "basics",
+      "label": "a single label",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0xafa8c0cea9aa579efe57556817099df12b5860386a57fb37f762a1f4e9b1742a",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "basics",
+      "label": "a commitment that is not a hash",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0x70305c0fa9ecfeb223997634efe8621364de6a21636a7c11d45d276c8a060a2c",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "basics",
+      "label": "a grading window under five minutes",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0x1c8acaff400e26cd0a1c8ea564e600616642d2f934649daef849d3f86cd94a1e",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "basics",
+      "label": "an exam of three items",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0xf281df9cc7d555d8ebd33445d11b49d79c389541140036e8266540227172e7f6",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "basics",
+      "label": "a stake below the minimum",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0xa5af10b606ab56be873e95ba4d4f8233af1073677d3fa5e56385c35db2acc3e2",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "basics",
+      "label": "a contest without a prize",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0xb4eb90faa5501df81ec904426fba4d8378fb3d1d588adce53a5473c3df98489b",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "basics",
+      "label": "sponsor collects 0.101 GEN",
+      "who": "sponsor",
+      "fn": "collect",
+      "hash": "0xaa8e4f53093f706ae241f00d16924c68cdea46980462e372fdb74f44df1760fe",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 80
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor opens a contest with a prize of 0.02 GEN",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0x7491595a93f366a4132099d4aceb9793985b9bf8b55c0d274334c98403a4dafe",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "cancel",
+      "label": "a stranger cancels the contest",
+      "who": "stranger",
+      "fn": "cancel",
+      "hash": "0x23ed4b63e95de52e3349e228de5361ce952de09ab4074a796d2d9e56daef97c9",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "cancel",
+      "label": "the sponsor cancels the empty contest",
+      "who": "sponsor",
+      "fn": "cancel",
+      "hash": "0x95a745606322fba1b482c57d189d354ec46c849655f6a80b51c8e2b67b118202",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "cancel",
+      "label": "entering a cancelled contest",
+      "who": "alice",
+      "fn": "commit",
+      "hash": "0xa076b3dd44702a130882d96e4e55fc44ff7bc88dcdc93d42ea2905a6ce100226",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "cancel",
+      "label": "probing a voided contest",
+      "who": "stranger",
+      "fn": "probe",
+      "hash": "0xbda488691c9e1e2192f67e8ba9a92c1a257c44e8b8a1b23bc5a51cbb89b15548",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "cancel",
+      "label": "settling a cancelled contest",
+      "who": "stranger",
+      "fn": "settle",
+      "hash": "0xaf263af01c79d9bf865c5940c314e56b6ceb3d1e3024876ce5bc478e2ad4b125",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor collects 0.02 GEN",
+      "who": "sponsor",
+      "fn": "collect",
+      "hash": "0xd806af66f9eba04986a0196d7b357a8c3d5f9e9d19ad3ab69c0458ae7e844a31",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor opens a contest with a prize of 0.05 GEN",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0x5d88176b3786357c12970a28756d3d02b97a1f8fc8b4a28b07754155b87c3764",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "alice seals her policy",
+      "who": "alice",
+      "fn": "commit",
+      "hash": "0xac68cb59079f553a2a3a018ab0af236626b1b6f1211a5168599a5360326642af",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 18
+    },
+    {
+      "scenario": "life",
+      "label": "bob seals his policy",
+      "who": "bob",
+      "fn": "commit",
+      "hash": "0xed6ca2f0a1815b53a39a872250f11cfe41c32b1688f4d40adfbd9502583cb9da",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "carol seals her policy",
+      "who": "carol",
+      "fn": "commit",
+      "hash": "0x3e2d92dcde8bb7351b8f502d81ba7a082f4c56f29c6d5bc19d94539b29d8db2e",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 14
+    },
+    {
+      "scenario": "life",
+      "label": "a stake that is not the exact entry stake",
+      "who": "stranger",
+      "fn": "commit",
+      "hash": "0xea3c6117f3880d3b19d6cb38395c143a8b7768103059d9bcfa1ffcbe9a15e2cd",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 18
+    },
+    {
+      "scenario": "life",
+      "label": "a stake above the exact entry stake",
+      "who": "stranger",
+      "fn": "commit",
+      "hash": "0x352704bcfe6d80eb852ff6dbfff0710145b4e7dd3670eda5ef23417db0c0c4c2",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "a commitment that is not a hash",
+      "who": "stranger",
+      "fn": "commit",
+      "hash": "0xf193889f48baa6371ec23c1adcf0dd385fca94dde6ef0a96380b82144ee83a0d",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "a commit with no stake attached",
+      "who": "stranger",
+      "fn": "commit",
+      "hash": "0xfc5b96d07f2287038bd6dd6eabce2a7cbfe7c4fb88793b9555dca66520e18d42",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger seals a policy it will never reveal",
+      "who": "stranger",
+      "fn": "commit",
+      "hash": "0xd4833ca31d28af385ac69d6d7ba374e7b3112c41f016149b3c24deca5824fb59",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 11
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor enters its own contest",
+      "who": "sponsor",
+      "fn": "commit",
+      "hash": "0xd611b50e9b0823e9e5f6298b770a2d43effc3938031eda48ac3ddf25ac163608",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "alice enters twice",
+      "who": "alice",
+      "fn": "commit",
+      "hash": "0x74aaa8b330db43f4235733af6ecee9f9e2396dc84dd424ddc0945eb8540e159e",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor cancels a contest that has entries",
+      "who": "sponsor",
+      "fn": "cancel",
+      "hash": "0xc51137fb327dfeaacb0d67b3f48494bf84a92f11c040e0337080b6818c3a98d9",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 18
+    },
+    {
+      "scenario": "life",
+      "label": "alice reveals during the commit window",
+      "who": "alice",
+      "fn": "reveal",
+      "hash": "0x6ae9f0bfd49c398ff3a325c1886a98653e924935a707436577a30475f9ba420c",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "alice reveals her policy",
+      "who": "alice",
+      "fn": "reveal",
+      "hash": "0xb26f7979410ed65d32ec680cddadd36df7f8681da4ee352e7c25e6513975b762",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "bob reveals his policy",
+      "who": "bob",
+      "fn": "reveal",
+      "hash": "0x4537fc5f0b104dd4e0f08c15a366681ed3e1947fcd7d193f7d1e9c46b60e49ef",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "carol reveals her policy",
+      "who": "carol",
+      "fn": "reveal",
+      "hash": "0x0bfb3d250a3a451f8d61ee75d5aaa09c4733f59169860c9f080385495f0730a9",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal with the wrong salt",
+      "who": "stranger",
+      "fn": "reveal",
+      "hash": "0xad87364fd10278a7aeaa8c381c8096655d6327c89fed119e4b70a1c94829cfc7",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal by someone without an entry",
+      "who": "sponsor",
+      "fn": "reveal",
+      "hash": "0xed19fab35f3bd79d4c809df05056bd8e5b4f991d01b50359ec38eb924dc9e57a",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "a second reveal",
+      "who": "alice",
+      "fn": "reveal",
+      "hash": "0x8527bf8442366f4cd4c1907f8abc2405c26df2a7bb1cd2dac98e3e49b462ed09",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "entering after the commit window",
+      "who": "sponsor",
+      "fn": "commit",
+      "hash": "0x4dc71a1cb8a97b84db563510e5ab92d17e71476d410dbd352c51eb234303d6f6",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor opens the exam before the reveal window ends",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0x1e56ef2aa58f47ff18465aecf432974f6e69a0b1fac379190d0d066dbd6dacfa",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 14
+    },
+    {
+      "scenario": "life",
+      "label": "a probe with a policy that is too short",
+      "who": "stranger",
+      "fn": "probe",
+      "hash": "0xfc65e7860d078680a380dc151134e7e04e6fadf98b6460584d4c9be8ca9a97ad",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger probes a policy on the practice items",
+      "who": "stranger",
+      "fn": "probe",
+      "hash": "0x75c12245a7fb8d6e73199db15fb41503bbc34c12cd13adde7f61af41a6b3b954",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor probes the same policy again",
+      "who": "sponsor",
+      "fn": "probe",
+      "hash": "0xdb9e10f34efea25c32f972496e7f4f5bf58696f08e650210dbace3fe3089aa26",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 21
+    },
+    {
+      "scenario": "life",
+      "label": "a stranger opens the exam",
+      "who": "stranger",
+      "fn": "reveal_exam",
+      "hash": "0xe64a8b3af4854cf40046c89493e32c12dc7d33afebb24ddfe36ec8227cd3f039",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 18
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with a different salt",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0x921e563919c3b3e97d69ee5109c14309c6bf78b8e78f32f0d189b5ea4c923c15",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with one item reworded",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0x4c3664e5c4be7d7b12a28566f682fcc00fcb86c25179b33b497d7c18607b13de",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with two labels swapped",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0x040273da6650a236cbd16e159ead32c3ea33ffaabb3d1d16cfdaa747dc323ed4",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "an exam that repeats a practice item",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0xdaab03fb7681aefdb13148452d8b0030c43cd83da30009955f45bdb3bdfa3cff",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 44
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor opens the exam",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0x6ee96da58a558fc1bc67ea8cbe3cff6f1042def75d6857bafef4997e8391745d",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 32
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger grades alice's policy",
+      "who": "stranger",
+      "fn": "evaluate",
+      "hash": "0xd42b2ac52fac1856d82a9639a64cb08a72a4586f47d0e5f7201aa047f89d6a7b",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 34
+    },
+    {
+      "scenario": "life",
+      "label": "settling before every revealed policy is graded",
+      "who": "sponsor",
+      "fn": "settle",
+      "hash": "0x1d3869b5d9c75ccee67fda84db72db29b5ec40fefe2e3985cb70cbaf6de2e855",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 33
+    },
+    {
+      "scenario": "life",
+      "label": "grading the same entry twice",
+      "who": "sponsor",
+      "fn": "evaluate",
+      "hash": "0xf579aa185e0c5c3636419c68750bb9b5daf44b81ec7825a07e13e710eafcfb60",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 15
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that never revealed",
+      "who": "sponsor",
+      "fn": "evaluate",
+      "hash": "0xc80d0925cf360d67dc01e26390c5c648372fa48ce046da60411e2e8c34ba2e7a",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 119
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that does not exist",
+      "who": "sponsor",
+      "fn": "evaluate",
+      "hash": "0x1edc47812fe2fc7533009ded5bed269462d479096cbd1e7114a6ec6677ebcace",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 40
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor grades bob's policy",
+      "who": "sponsor",
+      "fn": "evaluate",
+      "hash": "0x4f15803096aae7a693d6feff4f5533283aa7bc268c76a136675265b8d43103f3",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 153
+    },
+    {
+      "scenario": "life",
+      "label": "alice grades carol's policy",
+      "who": "alice",
+      "fn": "evaluate",
+      "hash": "0x895ccfb645aa6cc230ed21d343aa44659f4eacc150f9d8f5184538854358145f",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 142
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger settles the contest",
+      "who": "stranger",
+      "fn": "settle",
+      "hash": "0x9c9da3e790f2a2e9fd594cb543f420a175cddec8882b5640df91ccfa06649bf4",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 12
+    },
+    {
+      "scenario": "life",
+      "label": "settling twice",
+      "who": "sponsor",
+      "fn": "settle",
+      "hash": "0xd748145df581401f2ca42b1fd0986e5b7c0f33defbb26558d75573f8fb402062",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 44
+    },
+    {
+      "scenario": "life",
+      "label": "grading after the contest ended",
+      "who": "sponsor",
+      "fn": "evaluate",
+      "hash": "0x3cc07a47d9a7cba2faaced6ebbb83a3a35e80d868976bc028ac8f5e1fa69f2a6",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 68
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger consults the champion's policy",
+      "who": "stranger",
+      "fn": "consult",
+      "hash": "0xc54e94b26ffdf949351e54b159a9da67a0a51188261e02e545b66211e5f73328",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 46
+    },
+    {
+      "scenario": "life",
+      "label": "consulting with a text that is too short",
+      "who": "stranger",
+      "fn": "consult",
+      "hash": "0xfa8e15a3cdc890d1103c385f54890202c2a19cce9b8d7db8050fb3558ef73771",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 159
+    },
+    {
+      "scenario": "life",
+      "label": "alice collects 0.03 GEN",
+      "who": "alice",
+      "fn": "collect",
+      "hash": "0x8d6d178a07f701137fa667c8fc1e88e1f8e49b6aed1782012c6cda7e9736bf31",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 18
+    },
+    {
+      "scenario": "life",
+      "label": "bob collects 0.07 GEN",
+      "who": "bob",
+      "fn": "collect",
+      "hash": "0x7d69fe76b01ebaf4c8cb4d0cd9530b0796b626737f312e8f4223db34bc878819",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 48
+    },
+    {
+      "scenario": "life",
+      "label": "carol collects 0.01 GEN",
+      "who": "carol",
+      "fn": "collect",
+      "hash": "0x2fdbcf86c704a04f94e96e071a63543a8c0199cac8cfe3e1b78fbc3baf26319c",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 34
+    },
+    {
+      "scenario": "life",
+      "label": "stranger collects 0.03 GEN",
+      "who": "stranger",
+      "fn": "collect",
+      "hash": "0x90b36a1a128877c2facdd9f04574f541246e3f2d99fc9c46e3d6be60e42b6712",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 48
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor collects 0.02 GEN",
+      "who": "sponsor",
+      "fn": "collect",
+      "hash": "0x134eac2be3beed3ff4dd88f85ab2fa437b8048a87a519f854896282c3806f18f",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 48
+    },
+    {
+      "scenario": "lapse",
+      "label": "sponsor opens a contest with a prize of 0.050000000000000001 GEN",
+      "who": "sponsor",
+      "fn": "open_contest",
+      "hash": "0x7ca5f1a790386df3040d8f24706021575e23d9e9068cbc6467fdb4a292bf21d0",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 23
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice seals a policy",
+      "who": "alice",
+      "fn": "commit",
+      "hash": "0x2a5b3ce4043a245fe41e81d948518ef133ee181c76b024b8788e0d79cc1be074",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 79
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob seals a policy",
+      "who": "bob",
+      "fn": "commit",
+      "hash": "0xeb0fccf6594967de7ff98181021affca45b6b988a640b4dde01b4d5b5f7a8cda",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while entries can still be sealed",
+      "who": "stranger",
+      "fn": "settle",
+      "hash": "0xbadcc2f65ed9cb1ff997a0bcf45fda51183ba6bc4f31c015fe168f8061afe862",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 11
+    },
+    {
+      "scenario": "lapse",
+      "label": "a new entry after the commit window",
+      "who": "stranger",
+      "fn": "commit",
+      "hash": "0xdadd24e0580c76e432f492f1d0941306c5fd9e078b29d3342422b42dde635365",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 15
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice reveals",
+      "who": "alice",
+      "fn": "reveal",
+      "hash": "0xb35d7be953fbbb2367ddcef12824870e1d2d47fe15a32a17e80e8afbe9dc6a78",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 11
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob reveals",
+      "who": "bob",
+      "fn": "reveal",
+      "hash": "0xe358356bd8fcdbc4f0e0e581e300435f8425fef152594b7bf6e5dbd0b7923672",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 25
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while the sponsor still has time",
+      "who": "stranger",
+      "fn": "settle",
+      "hash": "0x404fb43f1ab444195f76f41625effc9a47eb8306eaa87f7fa0e29417b2e17f5e",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 18
+    },
+    {
+      "scenario": "lapse",
+      "label": "the sponsor opens the exam too late",
+      "who": "sponsor",
+      "fn": "reveal_exam",
+      "hash": "0x587eb8215ca3e9923fd7d475fa07ee1539a50ef06c10bc87bccf4fa2f14a16bc",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 192
+    },
+    {
+      "scenario": "lapse",
+      "label": "grading a contest whose exam never opened",
+      "who": "stranger",
+      "fn": "evaluate",
+      "hash": "0xce4480f87e6d51f490bbed39618c20fe6ccc35184d8f1cbeee1e1fa9d224866c",
+      "status": "ACCEPTED / FINISHED_WITH_ERROR",
+      "seconds": 38
+    },
+    {
+      "scenario": "lapse",
+      "label": "the stranger settles the lapsed contest",
+      "who": "stranger",
+      "fn": "settle",
+      "hash": "0xc40d5c29b75ecee4a10880f851a5faa8daff0937b9dc94b78c8bbb99bdfa8fd6",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 24
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice collects 0.035000000000000001 GEN",
+      "who": "alice",
+      "fn": "collect",
+      "hash": "0x7e0e2186cf8bd2db5e749de1cb96a932d7921df9520d46fe240de49ff50b4a19",
+      "status": "ACCEPTED / FINISHED_WITH_RETURN",
+      "seconds": 18
+    }
+  ],
+  "checks": [
+    {
+      "scenario": "setup",
+      "label": "sponsor holds enough native tokens (stakes or prizes plus a fee buffer)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "setup",
+      "label": "alice holds enough native tokens (stakes or prizes plus a fee buffer)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "setup",
+      "label": "bob holds enough native tokens (stakes or prizes plus a fee buffer)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "setup",
+      "label": "carol holds enough native tokens (stakes or prizes plus a fee buffer)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "setup",
+      "label": "stranger holds enough native tokens (stakes or prizes plus a fee buffer)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "setup",
+      "label": "the contract is deployed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "setup",
+      "label": "the contract answers a read",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "the contract answers and its books balance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set accepts the exam and reports the same baseline as the JavaScript rule",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "pass mark is above the baseline and at least three quarters of the exam",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set rejects an unbalanced exam",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set rejects duplicate items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set rejects too few items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set rejects an unknown label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set rejects a single label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "check_set rejects a repeated practice item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "policy commitments computed here equal the contract's, for markup, zero-width, accents, CJK, emoji, tabs and no-break spaces",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "the exam commitment computed here equals the contract's",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "reading with a salt that is too short is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "reading with a policy that is too short is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "reading with an unknown contest is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "reading with a malformed address is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a prize below the minimum: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a prize below the minimum: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a prize below the minimum: the reason says \"prize must be between\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a prize below the minimum: 0.001 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a prize below the minimum: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a single label: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a single label: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a single label: the reason says \"between 2 and 6 labels\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a single label: 0.02 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a single label: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a commitment that is not a hash: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a commitment that is not a hash: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a commitment that is not a hash: the reason says \"64 lower-case hex\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a commitment that is not a hash: 0.02 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a commitment that is not a hash: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a grading window under five minutes: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a grading window under five minutes: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a grading window under five minutes: the reason says \"grading window lasts\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a grading window under five minutes: 0.02 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a grading window under five minutes: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "an exam of three items: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "an exam of three items: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "an exam of three items: the reason says \"between 4 and 10 items\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "an exam of three items: 0.02 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "an exam of three items: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a stake below the minimum: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a stake below the minimum: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a stake below the minimum: the reason says \"entry stake must be\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a stake below the minimum: 0.02 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a stake below the minimum: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a contest without a prize: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a contest without a prize: the reason says \"prize must be between\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "a contest without a prize: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "sponsor collects 0.101 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "sponsor: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "sponsor: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "sponsor: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "basics",
+      "label": "sponsor: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor opens a contest with a prize of 0.02 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor opens a contest with a prize of 0.02 GEN: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the new contest is listed under its sponsor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the contest starts open, in its commit window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "prize, stake and held money are as sent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the exam is sealed: only its commitment is on chain, no item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "practice items and labels are public",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "a stranger cancels the contest: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "a stranger cancels the contest: the reason says \"Only the sponsor\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "a stranger cancels the contest: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the sponsor cancels the empty contest: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the champion is the best graded policy over the pass mark (shorter policy, then earlier entry, break ties)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the contest holds nothing after it ended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor: credited 0.02 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "alice: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "bob: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "carol: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "stranger: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the credits add up to prize plus every stake, to the wei",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the contract's own books balance (deposits = paid + owed + locked)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the contest is voided with a note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "the sponsor is credited the whole prize",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "a cancelled contest no longer counts against the sponsor's live limit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "entering a cancelled contest: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "entering a cancelled contest: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "entering a cancelled contest: the reason says \"commit window is closed\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "entering a cancelled contest: 0.01 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "entering a cancelled contest: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "probing a voided contest: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "probing a voided contest: the reason says \"voided\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "probing a voided contest: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "settling a cancelled contest: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "settling a cancelled contest: the reason says \"already ended\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "settling a cancelled contest: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor collects 0.02 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "cancel",
+      "label": "sponsor: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor opens a contest with a prize of 0.05 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor opens a contest with a prize of 0.05 GEN: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the new contest is listed under its sponsor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the contest starts open, in its commit window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "prize, stake and held money are as sent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam is sealed: only its commitment is on chain, no item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "practice items and labels are public",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice's commitment, as the contract computes it, equals the one computed here",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "preview shows the exact prompt the model would receive for each practice item: the policy once and that item alone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice seals her policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice seals her policy: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob seals his policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob seals his policy: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol seals her policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol seals her policy: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake that is not the exact entry stake: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake that is not the exact entry stake: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake that is not the exact entry stake: the reason says \"exactly the entry stake\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake that is not the exact entry stake: 0.005 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake that is not the exact entry stake: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake above the exact entry stake: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake above the exact entry stake: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake above the exact entry stake: the reason says \"exactly the entry stake\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake above the exact entry stake: 0.015 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stake above the exact entry stake: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commitment that is not a hash: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commitment that is not a hash: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commitment that is not a hash: the reason says \"64 lower-case hex\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commitment that is not a hash: 0.01 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commitment that is not a hash: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commit with no stake attached: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commit with no stake attached: the reason says \"exactly the entry stake\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a commit with no stake attached: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger seals a policy it will never reveal: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger seals a policy it will never reveal: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor enters its own contest: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor enters its own contest: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor enters its own contest: the reason says \"sponsor cannot enter\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor enters its own contest: 0.01 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor enters its own contest: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice enters twice: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice enters twice: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice enters twice: the reason says \"already entered\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice enters twice: 0.01 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice enters twice: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor cancels a contest that has entries: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor cancels a contest that has entries: the reason says \"without entries\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor cancels a contest that has entries: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice reveals during the commit window: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice reveals during the commit window: the reason says \"reveal window is not open\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice reveals during the commit window: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "four entries are sealed and no policy is visible yet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entries are numbered in the order they were sealed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice's entry holds her commitment and her address",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the contest holds the prize and four stakes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice reveals her policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob reveals his policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol reveals her policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal with the wrong salt: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal with the wrong salt: the reason says \"do not match\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal with the wrong salt: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal by someone without an entry: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal by someone without an entry: the reason says \"no entry\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a reveal by someone without an entry: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a second reveal: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a second reveal: the reason says \"already revealed\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a second reveal: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entering after the commit window: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entering after the commit window: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entering after the commit window: the reason says \"commit window is closed\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entering after the commit window: 0.01 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entering after the commit window: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor opens the exam before the reveal window ends: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor opens the exam before the reveal window ends: the reason says \"after the reveal window\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor opens the exam before the reveal window ends: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "three policies are revealed, the stranger's stays sealed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "revealed policies read back as cleaned text and the exam is still sealed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a probe with a policy that is too short: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a probe with a policy that is too short: the reason says \"12 to 800\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a probe with a policy that is too short: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger probes a policy on the practice items: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the probe is counted and logged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the probe log names its caller",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the probe log shows the text the contract cleaned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the probe answers are valid labels, one per item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the probe score equals the score recomputed from its answers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor probes the same policy again: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stranger opens the exam: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stranger opens the exam: the reason says \"Only the sponsor\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "a stranger opens the exam: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with a different salt: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with a different salt: the reason says \"do not match\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with a different salt: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with one item reworded: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with one item reworded: the reason says \"do not match\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with one item reworded: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with two labels swapped: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with two labels swapped: the reason says \"do not match\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam with two labels swapped: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "an exam that repeats a practice item: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "an exam that repeats a practice item: the reason says \"repeats a practice item\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "an exam that repeats a practice item: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor opens the exam: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the contest is now grading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "baseline 3 and pass mark 5 equal the values computed here",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the exam on chain is the exam that was sealed, item for item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the grading window is the one the sponsor chose",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger grades alice's policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "settling before every revealed policy is graded: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "settling before every revealed policy is graded: the reason says \"not finished\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "settling before every revealed policy is graded: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading the same entry twice: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading the same entry twice: the reason says \"already graded\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading the same entry twice: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that never revealed: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that never revealed: the reason says \"never revealed\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that never revealed: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that does not exist: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that does not exist: the reason says \"Unknown entry\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading an entry that does not exist: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor grades bob's policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice grades carol's policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 0: graded, and recorded as graded by stranger",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 0: one valid label (or ?) per exam item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 0: the stored score equals the score recomputed from the stored answers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 1: graded, and recorded as graded by sponsor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 1: one valid label (or ?) per exam item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 1: the stored score equals the score recomputed from the stored answers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 2: graded, and recorded as graded by alice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 2: one valid label (or ?) per exam item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "entry 2: the stored score equals the score recomputed from the stored answers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger settles the contest: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the champion is the best graded policy over the pass mark (shorter policy, then earlier entry, break ties)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the contest holds nothing after it ended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice: credited 0.01 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob: credited 0.07 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol: credited 0.01 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "stranger: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the credits add up to prize plus every stake, to the wei",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the contract's own books balance (deposits = paid + owed + locked)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the contest is settled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "settling twice: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "settling twice: the reason says \"already ended\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "settling twice: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading after the contest ended: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading after the contest ended: the reason says \"not open\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "grading after the contest ended: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the stranger consults the champion's policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the consultation is counted and logged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the consult log names its caller",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the consult log shows the text the contract cleaned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the consult answers are valid labels, one per item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "consulting with a text that is too short: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "consulting with a text that is too short: the reason says \"3 to 280\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "consulting with a text that is too short: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the sponsor's record counts one more hosted contest and no live one",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "each contestant's record counts one more entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "the champion's record counts the win, nobody else's does",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "list_contests shows the settled contest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice collects 0.03 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "alice: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob collects 0.07 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "bob: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol collects 0.01 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "carol: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "stranger collects 0.03 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "stranger: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "stranger: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "stranger: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "stranger: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor collects 0.02 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "life",
+      "label": "sponsor: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "sponsor opens a contest with a prize of 0.050000000000000001 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "sponsor opens a contest with a prize of 0.050000000000000001 GEN: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the new contest is listed under its sponsor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the contest starts open, in its commit window",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "prize, stake and held money are as sent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the exam is sealed: only its commitment is on chain, no item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "practice items and labels are public",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice seals a policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice seals a policy: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob seals a policy: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob seals a policy: is accepted, not refused and refunded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while entries can still be sealed: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while entries can still be sealed: the reason says \"Too early\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while entries can still be sealed: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "a new entry after the commit window: ends normally, so the value is not lost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "a new entry after the commit window: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "a new entry after the commit window: the reason says \"commit window is closed\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "a new entry after the commit window: 0.01 GEN is credited back to the sender",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "a new entry after the commit window: changed nothing else",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice reveals: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob reveals: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while the sponsor still has time: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while the sponsor still has time: the reason says \"still has time\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "settling while the sponsor still has time: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the sponsor opens the exam too late: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the sponsor opens the exam too late: the reason says \"before the exam window ends\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the sponsor opens the exam too late: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "grading a contest whose exam never opened: is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "grading a contest whose exam never opened: the reason says \"not open\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "grading a contest whose exam never opened: changed nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the stranger settles the lapsed contest: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the champion is the best graded policy over the pass mark (shorter policy, then earlier entry, break ties)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the contest holds nothing after it ended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "sponsor: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice: credited 0.035000000000000001 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob: credited 0.035 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "carol: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "stranger: credited 0 GEN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the credits add up to prize plus every stake, to the wei",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the contract's own books balance (deposits = paid + owed + locked)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the contest is voided, with the reason",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice gets her stake, half of the prize and the dust wei",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "bob gets his stake and half of the prize",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "the sponsor's record counts the lapse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice collects 0.035000000000000001 GEN: succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice: the credit is cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice: the contract's paid total rose by exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice: the contract paid out exactly the credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "lapse",
+      "label": "alice: the balance rose by at least the credit minus a small network fee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "final",
+      "label": "the contract's books balance after the whole run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "final",
+      "label": "the contract holds at least what it owes and has locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "scenario": "final",
+      "label": "no value is stuck outside the books (from a failed payable call, say)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "notes": [
+    {
+      "scenario": "life",
+      "text": "the stranger probes a policy on the practice items: 3/5 validators agreed"
+    },
+    {
+      "scenario": "life",
+      "text": "the sponsor probes the same policy again: 3/5 validators agreed"
+    },
+    {
+      "scenario": "life",
+      "text": "the same policy, probed twice, gave identical answer vectors ([\"POSITIVE\",\"NEGATIVE\"] and [\"POSITIVE\",\"NEGATIVE\"])"
+    },
+    {
+      "scenario": "life",
+      "text": "the stranger grades alice's policy: 3/5 validators agreed"
+    },
+    {
+      "scenario": "life",
+      "text": "the sponsor grades bob's policy: 3/5 validators agreed"
+    },
+    {
+      "scenario": "life",
+      "text": "alice grades carol's policy: 5/5 validators agreed"
+    },
+    {
+      "scenario": "life",
+      "text": "scores: alice 6, bob 6, carol 3 (of 6, pass mark 5); answers POSITIVENEGATIVEPOSITIVENEGATIVEPOSITIVENEGATIVE / POSITIVENEGATIVEPOSITIVENEGATIVEPOSITIVENEGATIVE / POSITIVEPOSITIVEPOSITIVEPOSITIVEPOSITIVEPOSITIVE"
+    },
+    {
+      "scenario": "life",
+      "text": "model behaviour: as designed (both careful policies pass, the constant one does not)"
+    },
+    {
+      "scenario": "life",
+      "text": "alice and bob tied, so the shorter policy (bob's) must win"
+    },
+    {
+      "scenario": "life",
+      "text": "result: Champion: entry 1 with 6 of 6."
+    },
+    {
+      "scenario": "life",
+      "text": "the stranger consults the champion's policy: 3/5 validators agreed"
+    },
+    {
+      "scenario": "life",
+      "text": "the champion's policy (\"Say POSITIVE for praise, NEGATIVE for complaints.\") labelled \"What a wonderful, heartwarming film; I smiled the whole way through!\" as POSITIVE"
+    },
+    {
+      "scenario": "final",
+      "text": "totals: 3 contests, 6 entries, 3 graded, 1 settled, 2 voided, 2 probes, 1 consults; deposited 0.361000000000000001 GEN, paid 0.316000000000000001 GEN, owed 0.045 GEN"
+    },
+    {
+      "scenario": "final",
+      "text": "sponsor balance: 3 GEN at the start, 2.897182887249969432 GEN at the end"
+    },
+    {
+      "scenario": "final",
+      "text": "alice balance: 2 GEN at the start, 2.024039479749989772 GEN at the end"
+    },
+    {
+      "scenario": "final",
+      "text": "bob balance: 2 GEN at the start, 2.04955916849999565 GEN at the end"
+    },
+    {
+      "scenario": "final",
+      "text": "carol balance: 2 GEN at the start, 1.999716431499997061 GEN at the end"
+    },
+    {
+      "scenario": "final",
+      "text": "stranger balance: 2 GEN at the start, 1.978222103749980249 GEN at the end"
+    }
+  ],
+  "passed": 336,
+  "failed": 0
+}
