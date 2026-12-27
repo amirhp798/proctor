@@ -1,0 +1,13 @@
+.env
+.proctor-address
+.play-secrets.json
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+artifacts/*
+!artifacts/proctor.abi.json
+reports/*
+!reports/.gitkeep
+.gltest-artifacts/
+.play-secrets.json.tmp

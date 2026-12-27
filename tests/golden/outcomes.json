@@ -1,0 +1,1278 @@
+{
+ "games": [
+  {
+   "contests": [
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc007000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 0,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc014000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 1,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc004000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Cancelled by the sponsor before any entry.",
+     "entry_list": [],
+     "id": 2,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc003000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc007000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 3,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc005000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 4,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc002000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 5,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc003000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 66,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 6,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc001000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [],
+     "id": 7,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc005000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    }
+   ],
+   "paid": {
+    "0xc002000000000000000000000000000000000000": "4604000000000000001",
+    "0xc003000000000000000000000000000000000000": "8300000000000000003",
+    "0xc004000000000000000000000000000000000000": "8001000000000000003",
+    "0xc005000000000000000000000000000000000000": "8600000000000000003",
+    "0xc006000000000000000000000000000000000000": "3601000000000000002",
+    "0xc007000000000000000000000000000000000000": "100000000000000000",
+    "0xc014000000000000000000000000000000000000": "7300000000000000003",
+    "0xc015000000000000000000000000000000000000": "1000000000000000"
+   },
+   "refunded": {
+    "0xc002000000000000000000000000000000000000": "100000000000000000",
+    "0xc004000000000000000000000000000000000000": "701000000000000000",
+    "0xc006000000000000000000000000000000000000": "100000000000000000",
+    "0xc007000000000000000000000000000000000000": "100000000000000000",
+    "0xc015000000000000000000000000000000000000": "1000000000000000"
+   },
+   "seed": 101
+  },
+  {
+   "contests": [
+    {
+     "baseline": 3,
+     "champion": 1,
+     "ended_note": "Champion: entry 1 with 5 of 5.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 5
+      },
+      {
+       "evaluated": true,
+       "index": 2,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 1
+      }
+     ],
+     "id": 0,
+     "pass_mark": 4,
+     "prize": "10000000000000000",
+     "sponsor": "0xc003000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [],
+     "id": 1,
+     "pass_mark": 0,
+     "prize": "10000000000000000",
+     "sponsor": "0xc003000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Cancelled by the sponsor before any entry.",
+     "entry_list": [],
+     "id": 2,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc005000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc005000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 3,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc002000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 4,
+     "pass_mark": 0,
+     "prize": "10000000000000000",
+     "sponsor": "0xc004000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 5,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc015000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    }
+   ],
+   "paid": {
+    "0xc001000000000000000000000000000000000000": "2933333333333333334",
+    "0xc003000000000000000000000000000000000000": "110000000000000000",
+    "0xc004000000000000000000000000000000000000": "2943333333333333335",
+    "0xc005000000000000000000000000000000000000": "7000000000000000003",
+    "0xc006000000000000000000000000000000000000": "1104000000000000000",
+    "0xc014000000000000000000000000000000000000": "1000000000000000",
+    "0xc015000000000000000000000000000000000000": "12000000000000000",
+    "0xc016000000000000000000000000000000000000": "2634333333333333334"
+   },
+   "refunded": {
+    "0xc001000000000000000000000000000000000000": "300000000000000000",
+    "0xc003000000000000000000000000000000000000": "100000000000000000",
+    "0xc006000000000000000000000000000000000000": "101000000000000000",
+    "0xc015000000000000000000000000000000000000": "1000000000000000"
+   },
+   "seed": 102
+  },
+  {
+   "contests": [
+    {
+     "baseline": 3,
+     "champion": 1,
+     "ended_note": "Champion: entry 1 with 6 of 6.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 6
+      },
+      {
+       "evaluated": true,
+       "index": 2,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 66,
+       "revealed": true,
+       "score": 6
+      }
+     ],
+     "id": 0,
+     "pass_mark": 5,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc004000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Cancelled by the sponsor before any entry.",
+     "entry_list": [],
+     "id": 1,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc005000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 3,
+     "champion": 1,
+     "ended_note": "Champion: entry 1 with 5 of 6.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc005000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 2
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 5
+      },
+      {
+       "evaluated": true,
+       "index": 2,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 5
+      }
+     ],
+     "id": 2,
+     "pass_mark": 5,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc015000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 3,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc015000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 4,
+     "pass_mark": 0,
+     "prize": "10000000000000000",
+     "sponsor": "0xc006000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    }
+   ],
+   "paid": {
+    "0xc001000000000000000000000000000000000000": "2633333333333333334",
+    "0xc002000000000000000000000000000000000000": "2733333333333333334",
+    "0xc003000000000000000000000000000000000000": "100000000000000000",
+    "0xc004000000000000000000000000000000000000": "1200000000000000000",
+    "0xc005000000000000000000000000000000000000": "1100000000000000000",
+    "0xc006000000000000000000000000000000000000": "310000000000000000",
+    "0xc014000000000000000000000000000000000000": "1100000000000000000",
+    "0xc016000000000000000000000000000000000000": "2833333333333333335"
+   },
+   "refunded": {
+    "0xc002000000000000000000000000000000000000": "100000000000000000",
+    "0xc004000000000000000000000000000000000000": "100000000000000000",
+    "0xc016000000000000000000000000000000000000": "100000000000000000"
+   },
+   "seed": 103
+  },
+  {
+   "contests": [
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 0,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc002000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [],
+     "id": 1,
+     "pass_mark": 0,
+     "prize": "10000000000000000",
+     "sponsor": "0xc003000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 2,
+     "champion": 0,
+     "ended_note": "Champion: entry 0 with 4 of 4.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 4
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 66,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 2,
+     "pass_mark": 3,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc007000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 3,
+     "champion": 0,
+     "ended_note": "Champion: entry 0 with 5 of 5.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 5
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 3,
+     "pass_mark": 4,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc014000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 4,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc004000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc007000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 5,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc014000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    }
+   ],
+   "paid": {
+    "0xc001000000000000000000000000000000000000": "1000000000000000",
+    "0xc002000000000000000000000000000000000000": "2501000000000000000",
+    "0xc003000000000000000000000000000000000000": "210000000000000000",
+    "0xc004000000000000000000000000000000000000": "1002000000000000000",
+    "0xc007000000000000000000000000000000000000": "100000000000000000",
+    "0xc014000000000000000000000000000000000000": "7300000000000000003",
+    "0xc015000000000000000000000000000000000000": "100000000000000000",
+    "0xc016000000000000000000000000000000000000": "7101000000000000003"
+   },
+   "refunded": {
+    "0xc001000000000000000000000000000000000000": "1000000000000000",
+    "0xc002000000000000000000000000000000000000": "101000000000000000",
+    "0xc003000000000000000000000000000000000000": "100000000000000000",
+    "0xc007000000000000000000000000000000000000": "100000000000000000",
+    "0xc015000000000000000000000000000000000000": "100000000000000000",
+    "0xc016000000000000000000000000000000000000": "1000000000000000"
+   },
+   "seed": 104
+  },
+  {
+   "contests": [
+    {
+     "baseline": 2,
+     "champion": 0,
+     "ended_note": "Champion: entry 0 with 4 of 4.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 4
+      }
+     ],
+     "id": 0,
+     "pass_mark": 3,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc006000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 2,
+     "champion": 1,
+     "ended_note": "Champion: entry 1 with 4 of 4.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 3
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 4
+      }
+     ],
+     "id": 1,
+     "pass_mark": 3,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc006000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 3,
+     "champion": -1,
+     "ended_note": "Unsolved: no graded policy reached the pass mark; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc005000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 3,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": true,
+       "index": 4,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 2
+      }
+     ],
+     "id": 2,
+     "pass_mark": 4,
+     "prize": "10000000000000000",
+     "sponsor": "0xc007000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 3,
+     "pass_mark": 0,
+     "prize": "10000000000000000",
+     "sponsor": "0xc001000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 3,
+     "champion": -1,
+     "ended_note": "Unsolved: no graded policy reached the pass mark; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 66,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 4,
+     "pass_mark": 4,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc016000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Cancelled by the sponsor before any entry.",
+     "entry_list": [],
+     "id": 5,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc007000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 6,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc002000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    }
+   ],
+   "paid": {
+    "0xc001000000000000000000000000000000000000": "911000000000000000",
+    "0xc002000000000000000000000000000000000000": "1100000000000000000",
+    "0xc003000000000000000000000000000000000000": "7200000000000000003",
+    "0xc006000000000000000000000000000000000000": "2043333333333333334",
+    "0xc007000000000000000000000000000000000000": "7401000000000000003",
+    "0xc014000000000000000000000000000000000000": "533333333333333333",
+    "0xc015000000000000000000000000000000000000": "7735333333333333336"
+   },
+   "refunded": {
+    "0xc003000000000000000000000000000000000000": "100000000000000000",
+    "0xc006000000000000000000000000000000000000": "100000000000000000",
+    "0xc007000000000000000000000000000000000000": "401000000000000000",
+    "0xc014000000000000000000000000000000000000": "100000000000000000",
+    "0xc015000000000000000000000000000000000000": "301000000000000000"
+   },
+   "seed": 105
+  },
+  {
+   "contests": [
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Nobody revealed a policy.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc005000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc001000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 0,
+     "pass_mark": 0,
+     "prize": "7000000000000000003",
+     "sponsor": "0xc015000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 3,
+     "champion": 2,
+     "ended_note": "Champion: entry 2 with 5 of 5.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 66,
+       "revealed": true,
+       "score": 4
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc007000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": true,
+       "index": 2,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 5
+      }
+     ],
+     "id": 1,
+     "pass_mark": 4,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc005000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc015000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 2,
+     "pass_mark": 0,
+     "prize": "10000000000000000",
+     "sponsor": "0xc007000000000000000000000000000000000000",
+     "stake": "1000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc002000000000000000000000000000000000000",
+       "plen": 66,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 3,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc016000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 3,
+     "champion": 0,
+     "ended_note": "Champion: entry 0 with 6 of 6.",
+     "entry_list": [
+      {
+       "evaluated": true,
+       "index": 0,
+       "owner": "0xc016000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 6
+      },
+      {
+       "evaluated": true,
+       "index": 1,
+       "owner": "0xc014000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 5
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc003000000000000000000000000000000000000",
+       "plen": 0,
+       "revealed": false,
+       "score": 0
+      }
+     ],
+     "id": 4,
+     "pass_mark": 5,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc002000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "SETTLED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "Cancelled by the sponsor before any entry.",
+     "entry_list": [],
+     "id": 5,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc003000000000000000000000000000000000000",
+     "stake": "300000000000000000",
+     "status": "VOIDED"
+    },
+    {
+     "baseline": 0,
+     "champion": -1,
+     "ended_note": "The sponsor did not open the exam in time; the pool was shared among the revealed entries.",
+     "entry_list": [
+      {
+       "evaluated": false,
+       "index": 0,
+       "owner": "0xc006000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 1,
+       "owner": "0xc007000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      },
+      {
+       "evaluated": false,
+       "index": 2,
+       "owner": "0xc004000000000000000000000000000000000000",
+       "plen": 65,
+       "revealed": true,
+       "score": 0
+      }
+     ],
+     "id": 6,
+     "pass_mark": 0,
+     "prize": "1000000000000000000",
+     "sponsor": "0xc001000000000000000000000000000000000000",
+     "stake": "100000000000000000",
+     "status": "VOIDED"
+    }
+   ],
+   "paid": {
+    "0xc002000000000000000000000000000000000000": "750000000000000000",
+    "0xc003000000000000000000000000000000000000": "1663000000000000000",
+    "0xc004000000000000000000000000000000000000": "1633333333333333333",
+    "0xc006000000000000000000000000000000000000": "933333333333333334",
+    "0xc007000000000000000000000000000000000000": "533333333333333333",
+    "0xc014000000000000000000000000000000000000": "300000000000000000",
+    "0xc015000000000000000000000000000000000000": "7003000000000000003",
+    "0xc016000000000000000000000000000000000000": "1600000000000000000"
+   },
+   "refunded": {
+    "0xc002000000000000000000000000000000000000": "100000000000000000",
+    "0xc006000000000000000000000000000000000000": "400000000000000000",
+    "0xc007000000000000000000000000000000000000": "100000000000000000"
+   },
+   "seed": 106
+  }
+ ]
+}

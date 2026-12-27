@@ -1,0 +1,380 @@
+{
+  "ctor": {
+    "kwparams": {},
+    "params": []
+  },
+  "methods": {
+    "cancel": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "null"
+    },
+    "check_set": {
+      "kwparams": {},
+      "params": [
+        [
+          "labels",
+          "string"
+        ],
+        [
+          "cases",
+          "string"
+        ],
+        [
+          "practice",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "collect": {
+      "kwparams": {},
+      "params": [],
+      "payable": false,
+      "readonly": false,
+      "ret": "int"
+    },
+    "commit": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "commitment",
+          "string"
+        ]
+      ],
+      "payable": true,
+      "readonly": false,
+      "ret": "int"
+    },
+    "commitment_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "who",
+          "string"
+        ],
+        [
+          "policy",
+          "string"
+        ],
+        [
+          "salt",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "consult": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "text",
+          "string"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "string"
+    },
+    "contests_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "sponsor",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "credit_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "who",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "entry_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "who",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "evaluate": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "entry_index",
+          "int"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "int"
+    },
+    "get_contest": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "list_contests": {
+      "kwparams": {},
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "open_contest": {
+      "kwparams": {},
+      "params": [
+        [
+          "title",
+          "string"
+        ],
+        [
+          "brief",
+          "string"
+        ],
+        [
+          "labels",
+          "string"
+        ],
+        [
+          "practice",
+          "string"
+        ],
+        [
+          "set_commit",
+          "string"
+        ],
+        [
+          "n_cases",
+          "int"
+        ],
+        [
+          "stake",
+          "int"
+        ],
+        [
+          "max_entries",
+          "int"
+        ],
+        [
+          "commit_secs",
+          "int"
+        ],
+        [
+          "reveal_secs",
+          "int"
+        ],
+        [
+          "set_secs",
+          "int"
+        ],
+        [
+          "eval_secs",
+          "int"
+        ]
+      ],
+      "payable": true,
+      "readonly": false,
+      "ret": "int"
+    },
+    "preview": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "policy",
+          "string"
+        ],
+        [
+          "item",
+          "int"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "probe": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "policy",
+          "string"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "int"
+    },
+    "record_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "who",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "refusal_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "who",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "reveal": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "policy",
+          "string"
+        ],
+        [
+          "salt",
+          "string"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "int"
+    },
+    "reveal_exam": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ],
+        [
+          "cases",
+          "string"
+        ],
+        [
+          "salt",
+          "string"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "int"
+    },
+    "set_commitment_of": {
+      "kwparams": {},
+      "params": [
+        [
+          "sponsor",
+          "string"
+        ],
+        [
+          "labels",
+          "string"
+        ],
+        [
+          "cases",
+          "string"
+        ],
+        [
+          "salt",
+          "string"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "settle": {
+      "kwparams": {},
+      "params": [
+        [
+          "contest_id",
+          "int"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "int"
+    },
+    "solvency": {
+      "kwparams": {},
+      "params": [],
+      "readonly": true,
+      "ret": "string"
+    },
+    "stats": {
+      "kwparams": {},
+      "params": [],
+      "readonly": true,
+      "ret": "string"
+    }
+  }
+}

@@ -1,0 +1,993 @@
+{
+ "exams": [
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "fine",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": ""
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE, negative ,MIXED",
+   "name": "fine with three labels",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": ""
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE",
+   "name": "one label",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Use between 2 and 6 labels."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,positive",
+   "name": "repeated label",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Labels must be distinct."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NE-G",
+   "name": "bad label",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "A label starts with a letter and holds up to 16 of A-Z, 0-9 or _."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "three items",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Provide between 4 and 10 items."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "eleven items",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Provide between 4 and 10 items."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "note": 1,
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "extra key",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Each item must be an object with exactly \"text\" and \"label\"."
+  },
+  {
+   "exam": [
+    {
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "missing key",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Each item must be an object with exactly \"text\" and \"label\"."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": 5
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "text not a string",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Item text and label must be strings."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "short"
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "item too short",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Each item needs 8 to 280 characters."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "item too long",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Each item needs 8 to 280 characters."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00"
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "item of 280 emoji",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": ""
+  },
+  {
+   "exam": [
+    {
+     "label": "NEUTRAL",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "unlisted label",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "An item uses a label that is not in the label list."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "AN ABSOLUTE DELIGHT FROM THE FIRST SCENE TO THE LAST."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "duplicate items",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Items must be distinct."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "one label only",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "The exam must use at least two different labels."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "five to one",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "No label may cover more than half of the exam items (rounded up)."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "three to two",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": ""
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "repeats a practice item",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "An exam item repeats a practice item."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "\u0645\u06cc\u200c\u0631\u0648\u0645 \u0628\u0647 \u0633\u06cc\u0646\u0645\u0627"
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "\u0645\u06cc\u0631\u0648\u0645 \u0628\u0647 \u0633\u06cc\u0646\u0645\u0627"
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "duplicate apart from a joiner",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "A dull, tedious mess that wasted my evening."
+    }
+   ],
+   "reason": "Items must be distinct."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "\u0645\u06cc\u200c\u0631\u0648\u0645 \u0628\u0647 \u0633\u06cc\u0646\u0645\u0627"
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "repeats a practice item apart from a joiner",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "\u0645\u06cc\u0631\u0648\u0645 \u0628\u0647 \u0633\u06cc\u0646\u0645\u0627"
+    }
+   ],
+   "reason": "An exam item repeats a practice item."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "one practice item",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "I loved every minute of this wonderful film."
+    }
+   ],
+   "reason": "Provide between 2 and 4 items."
+  },
+  {
+   "exam": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "labels": "POSITIVE,NEGATIVE",
+   "name": "five practice items",
+   "practice": [
+    {
+     "label": "POSITIVE",
+     "text": "Practice review number 0."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Practice review number 1."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Practice review number 2."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Practice review number 3."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Practice review number 4."
+    }
+   ],
+   "reason": "Provide between 2 and 4 items."
+  }
+ ],
+ "policies": [
+  {
+   "policy": "short",
+   "reason": "A policy needs 12 to 800 characters."
+  },
+  {
+   "policy": "xxxxxxxxxxx",
+   "reason": "A policy needs 12 to 800 characters."
+  },
+  {
+   "policy": "xxxxxxxxxxxx",
+   "reason": ""
+  },
+  {
+   "policy": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "reason": ""
+  },
+  {
+   "policy": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "reason": "A policy needs 12 to 800 characters."
+  },
+  {
+   "policy": "  spaced    out  policy  ",
+   "reason": ""
+  },
+  {
+   "policy": "\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+   "reason": ""
+  },
+  {
+   "policy": "a                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                policy text",
+   "reason": "A policy needs 12 to 800 characters."
+  }
+ ]
+}

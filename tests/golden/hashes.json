@@ -1,0 +1,133 @@
+{
+ "exams": [
+  {
+   "commitment": "98f95eeec4214965e593221647b091ced2d4c016530e06134cb730afd32e2adf",
+   "items": [
+    {
+     "label": "POSITIVE",
+     "text": "An absolute delight from the first scene to the last."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "The plot collapses and the acting is painfully wooden."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Warm, funny and beautifully shot; I want to see it again."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "I walked out halfway through, bored and annoyed."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "A moving story with a superb cast and a perfect ending."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Lazy writing, flat jokes, and a finale that makes no sense."
+    }
+   ],
+   "name": "plain",
+   "salt": "salt-0123456789",
+   "sponsor": "0xc001000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "69e660a7eae71e9bae058d1757bdf146f4f2fdcf8937a6e79e86fcab226c15b7",
+   "items": [
+    {
+     "label": "POSITIVE",
+     "text": "Une belle surprise \u2014 j'ai ador\u00e9 chaque sc\u00e8ne, vraiment."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "\u4e00\u90e8\u4ee4\u4eba\u5931\u671b\u7684\u7535\u5f71\uff0c\u592a\u65e0\u804a\u4e86\u3002"
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Great fun \ud83d\ude00 from start to finish, loved it."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Tabs\tand\nnewlines  and <tags> made it a slog to sit through."
+    },
+    {
+     "label": "POSITIVE",
+     "text": "Zero\u200bwidth joy: a gorgeous, generous film."
+    },
+    {
+     "label": "NEGATIVE",
+     "text": "Boring\u00a0and\u2003bloated, I wanted my money back."
+    }
+   ],
+   "name": "unicode",
+   "salt": "salt-0123456789",
+   "sponsor": "0xc001000000000000000000000000000000000000"
+  }
+ ],
+ "policies": [
+  {
+   "commitment": "3283f865c0012987e69ee976e50fc9630482c9f6d1fb862289efa6dd47a6c8e9",
+   "contest": 3,
+   "policy": "Label each review POSITIVE when the writer enjoyed the film and NEGATIVE when they did not.",
+   "salt": "salt-0123456789",
+   "who": "0xc014000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "d4ebef2a2c083d1935ddff67a9d4d1de66a99cd857a9de65cb3dfcd339927fb9",
+   "contest": 4,
+   "policy": "  Label   each review\n\tPOSITIVE or NEGATIVE <b>carefully</b>\u200b.  ",
+   "salt": "salt-0123456789",
+   "who": "0xc015000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "e7e7c4b2374891a531740b20c42e2a44959d9cf3de7051fb95e649dd78479723",
+   "contest": 5,
+   "policy": "Beurteile jede Kritik nach dem Gef\u00fchl des Autors: begeistert ist POSITIVE, entt\u00e4uscht ist NEGATIVE.",
+   "salt": "salt-0123456789",
+   "who": "0xc016000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "c14adde045de47cebff871ae738080c7d91a60cf0bac3bec3888f20b44052fcb",
+   "contest": 6,
+   "policy": "\u6bcf\u6761\u8bc4\u8bba\u90fd\u8981\u6309\u4f5c\u8005\u7684\u611f\u53d7\u5206\u7c7b\uff0c\u559c\u6b22\u662f POSITIVE\uff0c\u4e0d\u559c\u6b22\u662f NEGATIVE\u3002",
+   "salt": "salt-0123456789",
+   "who": "0xc017000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "6ac97c01cd65ace54e8ec9d9046c70e319a1f23e24ce113a611cd8d31dbee698",
+   "contest": 7,
+   "policy": "Mark praise POSITIVE and complaints NEGATIVE \ud83d\ude00 and ignore the star rating completely.",
+   "salt": "salt-0123456789",
+   "who": "0xc018000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "949e571a0d96fbcb1cf4eaee3e9b2ed02192745cac9552f66be26e5b38ad3365",
+   "contest": 8,
+   "policy": "Non\u00a0breaking\u2003and\u2009thin spaces\u2028 and\u0000 control\u0007 characters, then answer.",
+   "salt": "salt-0123456789",
+   "who": "0xc019000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "ebd99b1cd94b770261b043fe72beb4599b4f8a99de3e9247c31840ac86bd3e5b",
+   "contest": 9,
+   "policy": "Zero\u200bwidth\u200c and soft\u00adhyphen and word\u2060joiner and BOM\ufeff all vanish when sealed.",
+   "salt": "salt-0123456789",
+   "who": "0xc01a000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "1bfcbea29b9427a05fae73151834f9701d1718a153662b6e362fc94e9c0bb8f1",
+   "contest": 10,
+   "policy": "Use {braces} and %s and 'quotes' and \"double quotes\" and back\\slashes in this policy text.",
+   "salt": "salt-0123456789",
+   "who": "0xc01b000000000000000000000000000000000000"
+  },
+  {
+   "commitment": "75ebbfe1d6a5c9fc3911079bb40a4774f07e8eafd72df17e65bb61ef1aa97c5f",
+   "contest": 11,
+   "policy": "\u0627\u06af\u0631 \u0646\u0648\u06cc\u0633\u0646\u062f\u0647 \u0631\u0627\u0636\u06cc \u0627\u0633\u062a \u0645\u06cc\u200c\u0646\u0648\u06cc\u0633\u06cc\u0645 POSITIVE\u200c \u200c\u0648 API\u200c\u200c\u0647\u0627 a\u200cb.",
+   "salt": "salt-0123456789",
+   "who": "0xc01c000000000000000000000000000000000000"
+  }
+ ]
+}
