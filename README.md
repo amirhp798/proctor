@@ -67,7 +67,7 @@ Not covered, stated plainly:
 - A policy that works by luck on one exam can win; the pass mark and balanced exams limit this, they do not remove it.
 - A policy that makes the model answer differently on each run cannot be graded; it fails consensus and its owner stays ungraded.
 - A policy cannot see the other items, so it cannot answer by position or rank. It can still answer by some surface feature of the text (its first letter, its length). That is a guess like any other, and several entries give several guesses.
-- Grading costs one model call per item: 4 to 10 calls for each `evaluate`, made by the leader and by every validator. The calls are started together. How long that takes on the public Studionet has not been measured. In the Studio sources the fee budget pays for storage and receipt bytes rather than model calls, and time is limited separately (600 s per node by default). A validator that gets no usable reply disagrees with a leader that graded; if it fails the same way as a leader that failed, they agree and the entry stays ungraded.
+- Grading costs one model call per item: 4 to 10 calls for each `evaluate`, made by the leader and by every validator. The calls are started together. On the 2026-12-27 Studionet run, the three successful 6-item `evaluate` calls took 34 s, 142 s, and 153 s; other exam sizes have not been measured. In the Studio sources the fee budget pays for storage and receipt bytes rather than model calls, and time is limited separately (600 s per node by default). A validator that gets no usable reply disagrees with a leader that graded; if it fails the same way as a leader that failed, they agree and the entry stays ungraded.
 - Value can still be stranded where the contract never gets to run its own code: value attached to a method that is not payable, to an unknown method or with the wrong number of arguments (only a hand-made client does that), or a payable call that ends `UNDETERMINED` or times out after Studio has already moved the value. No contract code can return it.
 - If a payout transfer fails after the credit was cleared, that credit is lost. `collect` is only sent to the caller's own address.
 - A grading window near the minimum lets quick graders race; the sponsor chooses it.
@@ -85,6 +85,7 @@ scripts/*.mjs               shared pieces: pacing, fees, receipts, hashing, acco
 scripts/schema.py           writes artifacts/proctor.abi.json and checks the public interface
 scripts/setup.sh, run-all.sh
 artifacts/proctor.abi.json  the generated interface
+reports/proctor-e2e-*.{md,json}  committed live Studionet reports
 ```
 
 ## Run it in a GitHub Codespace
@@ -101,7 +102,7 @@ The live run takes about 40 minutes because the contest windows are real time. `
 
 `node scripts/e2e.mjs` deploys a fresh contract (or uses `PROCTOR_ADDRESS`) and plays four scenarios: `basics` (views, commitment arithmetic against the contract, refused `open_contest` calls, with the refunds collected), `cancel`, `life` (the whole contest with four contestants: a careful policy, a shorter careful policy, a constant-answer policy, and one that is sealed and never revealed; probes, grading by the model, settlement, consultation and payouts) and `lapse` (the sponsor never opens the exam). `--only life,lapse` picks some, `--dry-run` prints the plan and touches no network, and `--local` rehearses everything offline.
 
-Every check holds whatever the model answers. The script predicts commitments, scores, the champion and each account's credit to the wei from the contract's public rules, and compares them with the chain. It also checks that every refused call is refused *for the stated reason* and changes no contest (a refused call with value is a successful transaction that must credit exactly that value back), that `collect` raises the balance by the credit minus a small network fee, and that at the end the contract holds exactly what its books say it owes, no less and no more. What the model is expected to say (the careful policy passes, the constant one does not) is only reported as a note.
+Every check holds whatever the model answers. The script predicts commitments, scores, the champion and each account's credit to the wei from the contract's public rules, and compares them with the chain. It also checks that every refused call is refused *for the stated reason* and changes no contest (a refused call with value is a successful transaction that must credit exactly that value back), that `collect` moves the exact credit out of the contract and raises the balance by at least the credit minus a small network fee (allowing earlier fee refunds arriving at finalization), and that at the end the contract holds exactly what its books say it owes, no less and no more. What the model is expected to say (the careful policy passes, the constant one does not) is only reported as a note.
 
 Settings (environment or `.env`; see `.env.example`). A value set in the shell or as a Codespaces secret wins over `.env`:
 
@@ -150,6 +151,18 @@ python3 scripts/schema.py
 
 What the local checks cannot tell you: how the real network schedules and prices transactions, how the real model answers, and how long a payout takes. Only the live run answers those.
 
+## Latest Studionet run
+
+- **Date (UTC):** `2026-12-27` (`2026-12-27T08-16-48`)
+- **Network:** GenLayer Studionet (`https://studio.genlayer.com/api`, chain id `61999`, fee path `v6`)
+- **Deployed contract:** `0x77E79150C1A38779E3F82C513890F13e1505c0be`
+- **Windows used:** `COMMIT_SECS=900`, `REVEAL_SECS=720`, `SET_SECS=480`, `EVAL_SECS=1200`, `LAPSE_COMMIT_SECS=300`, `LAPSE_REVEAL_SECS=300`, `LAPSE_SET_SECS=180`
+- **Live E2E result:** **336 checks passed, 0 failed**
+- **Local and offline checks (same day, `SKIP_LIVE=1`):** static lint passed (`3 checks`), direct-mode pytest `298 passed, 0 failed`, offline script checks `161 passed, 0 failed` (`39` recorded contests, `9` with a champion), direct-mode rehearsal `350 passed, 0 failed`, ABI interface check passed (`10` writes, `13` views)
+- **On-chain totals:** `3` contests, `6` entries, `3` graded, `1` settled, `2` voided, `2` probes, `1` consult; `deposited 0.361000000000000001 GEN`, `paid 0.316000000000000001 GEN`, `owed 0.045 GEN` (books balanced, no value stuck outside the books)
+- **Consensus notes:** two repeated `probe` calls returned identical vectors (`["POSITIVE","NEGATIVE"]`, `3/5` validators agreed); `life` scores were Alice `6/6`, Bob `6/6`, Carol `3/6` (pass mark `5`), with Bob winning on shorter policy; champion `consult` agreed `3/5` (`POSITIVE`)
+- **Committed reports:** [`reports/proctor-e2e-2026-12-27T08-16-48.md`](reports/proctor-e2e-2026-12-27T08-16-48.md) and [`reports/proctor-e2e-2026-12-27T08-16-48.json`](reports/proctor-e2e-2026-12-27T08-16-48.json)
+
 ## Requirements
 
-Python 3.12 or newer, Node 20 or newer, `genlayer-test==0.30.0`, `genvm-linter==0.11.0`, `genlayer-js >= 2.0.0`, GenLayer CLI >= 0.40.0 if you deploy by other means. Studionet is `https://studio.genlayer.com/api`, chain id 61999.
+Python 3.12 or newer, Node 20 or newer, `genlayer-test==0.30.0`, `genvm-linter==0.11.0`, `pycryptodome>=3.20`, `cloudpickle>=3.0`, `genlayer-js >= 2.0.0`, GenLayer CLI >= 0.40.0 if you deploy by other means. Studionet is `https://studio.genlayer.com/api`, chain id 61999.
