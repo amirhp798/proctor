@@ -347,6 +347,17 @@ async function collectAndVerify(who) {
     return;
   }
   const paidBefore = BigInt((await statsNow()).paid);
+  const b0 = await booksNow();
+  const owing = BigInt(b0.owed) + BigInt(b0.locked);
+  let contractStart = await chain.balance(chain.address);
+  let sameBal = 0;
+  for (let i = 0; i < 12 && contractStart !== owing; i++) {
+    await chain.pause(5000);
+    const cur = await chain.balance(chain.address);
+    sameBal = cur === contractStart ? sameBal + 1 : 0;
+    contractStart = cur;
+    if (sameBal >= 6) break;
+  }
   const before = await chain.balance(who.address);
   const r = await mustWork(`${who.name} collects ${fmt(owed)}`, who, "collect", [], { kind: "message" });
   if (!r.out.ok) return;
@@ -354,17 +365,21 @@ async function collectAndVerify(who) {
   check(cleared.ok, `${who.name}: the credit is cleared`, `still ${cleared.value}`);
   const paid = await eventually(async () => BigInt((await statsNow()).paid) - paidBefore, (v) => v === owed);
   check(paid.ok, `${who.name}: the contract's paid total rose by exactly the credit`, `rose by ${paid.value}, credit was ${owed}`);
-  // The transfer is a message the chain delivers after the transaction is decided; wait for it, and for the unused fee to come back.
+  // The transfer is a message the chain delivers after the transaction is decided; earlier fee refunds can also arrive
+  // at finalization, so measure the exact wei leaving the contract and only bound the net fee from above.
   const deadline = Date.now() + PAYOUT_WAIT * 1000;
   let gained = 0n;
+  let paidOut = 0n;
   let fee = owed;
   for (;;) {
+    paidOut = contractStart - (await chain.balance(chain.address));
     gained = (await chain.balance(who.address)) - before;
     fee = owed - gained;
-    if ((fee >= 0n && fee <= MAX_NET_FEE) || Date.now() > deadline) break;
+    if ((paidOut === owed && fee <= MAX_NET_FEE) || Date.now() > deadline) break;
     await chain.pause(10000);
   }
-  check(fee >= 0n && fee <= MAX_NET_FEE, `${who.name}: the balance rose by the credit minus a small network fee`, `credit ${fmt(owed)}, balance gained ${fmt(gained)}, implied fee ${fmt(fee)}`);
+  check(paidOut === owed, `${who.name}: the contract paid out exactly the credit`, `credit ${fmt(owed)}, paid out ${fmt(paidOut)}`);
+  check(fee <= MAX_NET_FEE, `${who.name}: the balance rose by at least the credit minus a small network fee`, `credit ${fmt(owed)}, balance gained ${fmt(gained)}, implied fee ${fmt(fee)}`);
 }
 
 function verifyGraded(row, index, grader) {
